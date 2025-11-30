@@ -1,0 +1,968 @@
+[
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-batterie-agm-absorbent-glass-mat-agm-absorbent-glass-mat",
+    "images" : [
+      "systeme electrique\/batterie\/AGM (Absorbent Glass Mat)\/téléchargement (1).jpeg",
+      "systeme electrique\/batterie\/AGM (Absorbent Glass Mat)\/téléchargement (2).jpeg",
+      "systeme electrique\/batterie\/AGM (Absorbent Glass Mat)\/téléchargement (3).jpeg",
+      "systeme electrique\/batterie\/AGM (Absorbent Glass Mat)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Agm (Absorbent Glass Mat)",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-alternateur",
+    "images" : [
+      "moteur\/alternateur\/alternateurgeneral.webp",
+      "moteur\/alternateur\/altpeugeot206.webp",
+      "moteur\/alternateur\/altpg2062.jpeg",
+      "moteur\/alternateur\/altpg2063.jpeg",
+      "moteur\/alternateur\/altvwpolo5.jpeg",
+      "moteur\/alternateur\/altvwpolo52.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "L'alternateur convertit l'énergie mécanique du moteur en énergie électrique pour charger la batterie et alimenter les systèmes électriques du véhicule.\n\n**Spécifications techniques:**\n• Tension: 12V ou 24V\n• Puissance: 80-200A selon modèle\n• Régulation: 13.8-14.4V\n• Durée de vie: 100 000-150 000 km\n\n**Entretien:**\nVérifiez la tension de charge tous les 6 mois. Contrôlez les courroies d'entraînement. Remplacez si bruit anormal ou charge insuffisante.",
+    "name" : "Alternateur",
+    "shortDescription" : "L'alternateur convertit l'énergie mécanique du moteur en énergie électrique pour charger la batterie et alimenter les systèmes électriques du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-bobine-d'allumage-bobine-classique-bobine-classique",
+    "images" : [
+      "systeme electrique\/bobine d'allumage\/bobine classique\/téléchargement (1).jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "La bobine d'allumage transforme la basse tension de la batterie en haute tension nécessaire pour créer l'étincelle aux bougies.\n\n**Spécifications techniques:**\n• Type: Classique, Haute Performance, Sur Bougie\n• Tension secondaire: 15 000-40 000V\n• Tension primaire: 12V\n• Durée de vie: 80 000-120 000 km\n\n**Entretien:**\nVérifiez la résistance tous les 2 ans. Remplacez si ratés d'allumage. Contrôlez les connexions et l'isolation.",
+    "name" : "Bobine Classique",
+    "shortDescription" : "La bobine d'allumage transforme la basse tension de la batterie en haute tension nécessaire pour créer l'étincelle aux bougies.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-bobine-d'allumage-bobine-haute-performance-bobine-haute-performance",
+    "images" : [
+      "systeme electrique\/bobine d'allumage\/bobine haute performance\/téléchargement (1).jpeg",
+      "systeme electrique\/bobine d'allumage\/bobine haute performance\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "La bobine d'allumage transforme la basse tension de la batterie en haute tension nécessaire pour créer l'étincelle aux bougies.\n\n**Spécifications techniques:**\n• Type: Classique, Haute Performance, Sur Bougie\n• Tension secondaire: 15 000-40 000V\n• Tension primaire: 12V\n• Durée de vie: 80 000-120 000 km\n\n**Entretien:**\nVérifiez la résistance tous les 2 ans. Remplacez si ratés d'allumage. Contrôlez les connexions et l'isolation.",
+    "name" : "Bobine Haute Performance",
+    "shortDescription" : "La bobine d'allumage transforme la basse tension de la batterie en haute tension nécessaire pour créer l'étincelle aux bougies.",
+    "tags" : [
+      "système électrique",
+      "performance"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-bobine-d'allumage-bobine-sur-bougie-bobine-sur-bougie",
+    "images" : [
+      "systeme electrique\/bobine d'allumage\/bobine sur bougie\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "La bobine d'allumage transforme la basse tension de la batterie en haute tension nécessaire pour créer l'étincelle aux bougies.\n\n**Spécifications techniques:**\n• Type: Classique, Haute Performance, Sur Bougie\n• Tension secondaire: 15 000-40 000V\n• Tension primaire: 12V\n• Durée de vie: 80 000-120 000 km\n\n**Entretien:**\nVérifiez la résistance tous les 2 ans. Remplacez si ratés d'allumage. Contrôlez les connexions et l'isolation.",
+    "name" : "Bobine Sur Bougie",
+    "shortDescription" : "La bobine d'allumage transforme la basse tension de la batterie en haute tension nécessaire pour créer l'étincelle aux bougies.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-bosch-0124525017-volkswagen--audi-1.9-tdi-bosch-0124525017-volkswagen--audi-1.9-tdi",
+    "images" : [
+      "moteur\/alternateur\/Bosch 0124525017 (Volkswagen  Audi 1.9 TDI\/téléchargement (1).jpeg",
+      "moteur\/alternateur\/Bosch 0124525017 (Volkswagen  Audi 1.9 TDI\/téléchargement (2).jpeg",
+      "moteur\/alternateur\/Bosch 0124525017 (Volkswagen  Audi 1.9 TDI\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Bosch 0124525017 (Volkswagen Audi 1.9 Tdi",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "capteur-de-temperature-capteur-de-temperature",
+    "images" : [
+      "Capteur de température\/téléchargement (1).jpeg",
+      "Capteur de température\/téléchargement (2).jpeg",
+      "Capteur de température\/téléchargement (3).jpeg",
+      "Capteur de température\/téléchargement (4).jpeg",
+      "Capteur de température\/téléchargement (5).jpeg",
+      "Capteur de température\/téléchargement (6).jpeg",
+      "Capteur de température\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Capteur De Température",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-delphi-a0051-delphi-a0051",
+    "images" : [
+      "moteur\/alternateur\/Delphi A0051\/téléchargement (1).jpeg",
+      "moteur\/alternateur\/Delphi A0051\/téléchargement (4).jpeg",
+      "moteur\/alternateur\/Delphi A0051\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Delphi A0051",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-demarreur-demarreur-a-reduction-demarreur-a-reduction",
+    "images" : [
+      "systeme electrique\/démarreur\/demarreur a reduction\/téléchargement (1).jpeg",
+      "systeme electrique\/démarreur\/demarreur a reduction\/téléchargement (3).jpeg",
+      "systeme electrique\/démarreur\/demarreur a reduction\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le démarreur utilise l'énergie de la batterie pour faire tourner le moteur et permettre son démarrage.\n\n**Spécifications techniques:**\n• Type: Classique, Réduction, Intégré\n• Puissance: 1.0-2.5 kW\n• Tension: 12V\n• Durée de vie: 100 000-150 000 démarrages\n\n**Entretien:**\nVérifiez la batterie régulièrement. Contrôlez les connexions électriques. Remplacez si bruit anormal ou démarrage difficile.",
+    "name" : "Demarreur A Reduction",
+    "shortDescription" : "Le démarreur utilise l'énergie de la batterie pour faire tourner le moteur et permettre son démarrage.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-demarreur-demarreur-classique-demarreur-classique",
+    "images" : [
+      "systeme electrique\/démarreur\/demarreur classique\/téléchargement (1).jpeg",
+      "systeme electrique\/démarreur\/demarreur classique\/téléchargement (2).jpeg",
+      "systeme electrique\/démarreur\/demarreur classique\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le démarreur utilise l'énergie de la batterie pour faire tourner le moteur et permettre son démarrage.\n\n**Spécifications techniques:**\n• Type: Classique, Réduction, Intégré\n• Puissance: 1.0-2.5 kW\n• Tension: 12V\n• Durée de vie: 100 000-150 000 démarrages\n\n**Entretien:**\nVérifiez la batterie régulièrement. Contrôlez les connexions électriques. Remplacez si bruit anormal ou démarrage difficile.",
+    "name" : "Demarreur Classique",
+    "shortDescription" : "Le démarreur utilise l'énergie de la batterie pour faire tourner le moteur et permettre son démarrage.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-demarreur-demarreur-integre-demarreur-integre",
+    "images" : [
+      "systeme electrique\/démarreur\/demarreur integré\/téléchargement (2).jpeg",
+      "systeme electrique\/démarreur\/demarreur integré\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le démarreur utilise l'énergie de la batterie pour faire tourner le moteur et permettre son démarrage.\n\n**Spécifications techniques:**\n• Type: Classique, Réduction, Intégré\n• Puissance: 1.0-2.5 kW\n• Tension: 12V\n• Durée de vie: 100 000-150 000 démarrages\n\n**Entretien:**\nVérifiez la batterie régulièrement. Contrôlez les connexions électriques. Remplacez si bruit anormal ou démarrage difficile.",
+    "name" : "Demarreur Integré",
+    "shortDescription" : "Le démarreur utilise l'énergie de la batterie pour faire tourner le moteur et permettre son démarrage.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-denso-dan998-toyota--mazda-denso-dan998-toyota--mazda",
+    "images" : [
+      "moteur\/alternateur\/Denso DAN998 (Toyota  Mazda)\/téléchargement (1).jpeg",
+      "moteur\/alternateur\/Denso DAN998 (Toyota  Mazda)\/téléchargement (2).jpeg",
+      "moteur\/alternateur\/Denso DAN998 (Toyota  Mazda)\/téléchargement (3).jpeg",
+      "moteur\/alternateur\/Denso DAN998 (Toyota  Mazda)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Denso Dan998 (Toyota Mazda)",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "durites-de-refroidissement-durites-de-refroidissement",
+    "images" : [
+      "Durites de refroidissement\/téléchargement (1).jpeg",
+      "Durites de refroidissement\/téléchargement (4).jpeg",
+      "Durites de refroidissement\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Durites De Refroidissement",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-air-filtre-a-air-conique-filtre-a-air-conique",
+    "images" : [
+      "filtres\/filtre a air\/filtre a air conique\/téléchargement (1).jpeg",
+      "filtres\/filtre a air\/filtre a air conique\/téléchargement (3).jpeg",
+      "filtres\/filtre a air\/filtre a air conique\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.\n\n**Spécifications techniques:**\n• Type: Papier, Mousse, Conique, Sport\n• Efficacité: 99%+ particules > 5μm\n• Durée de vie: 15 000-30 000 km\n• Perte de charge: < 2.5 kPa\n\n**Entretien:**\nInspectez tous les 10 000 km. Remplacez si sale ou endommagé. Nettoyez les filtres réutilisables selon instructions.",
+    "name" : "Filtre A Air Conique",
+    "shortDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-air-filtre-a-air-mousse-filtre-a-air-mousse",
+    "images" : [
+      "filtres\/filtre a air\/filtre a air mousse\/téléchargement (1).jpeg",
+      "filtres\/filtre a air\/filtre a air mousse\/téléchargement (2).jpeg",
+      "filtres\/filtre a air\/filtre a air mousse\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.\n\n**Spécifications techniques:**\n• Type: Papier, Mousse, Conique, Sport\n• Efficacité: 99%+ particules > 5μm\n• Durée de vie: 15 000-30 000 km\n• Perte de charge: < 2.5 kPa\n\n**Entretien:**\nInspectez tous les 10 000 km. Remplacez si sale ou endommagé. Nettoyez les filtres réutilisables selon instructions.",
+    "name" : "Filtre A Air Mousse",
+    "shortDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-air-filtre-a-air-sec-filtre-a-air-sec",
+    "images" : [
+      "filtres\/filtre a air\/filtre a air sec\/téléchargement (1).jpeg",
+      "filtres\/filtre a air\/filtre a air sec\/téléchargement (2).jpeg",
+      "filtres\/filtre a air\/filtre a air sec\/téléchargement (3).jpeg",
+      "filtres\/filtre a air\/filtre a air sec\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.\n\n**Spécifications techniques:**\n• Type: Papier, Mousse, Conique, Sport\n• Efficacité: 99%+ particules > 5μm\n• Durée de vie: 15 000-30 000 km\n• Perte de charge: < 2.5 kPa\n\n**Entretien:**\nInspectez tous les 10 000 km. Remplacez si sale ou endommagé. Nettoyez les filtres réutilisables selon instructions.",
+    "name" : "Filtre A Air Sec",
+    "shortDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-air-filtre-a-air-sport-filtre-a-air-sport",
+    "images" : [
+      "filtres\/filtre a air\/filtre a air sport\/téléchargement (1).jpeg",
+      "filtres\/filtre a air\/filtre a air sport\/téléchargement (4).jpeg",
+      "filtres\/filtre a air\/filtre a air sport\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.\n\n**Spécifications techniques:**\n• Type: Papier, Mousse, Conique, Sport\n• Efficacité: 99%+ particules > 5μm\n• Durée de vie: 15 000-30 000 km\n• Perte de charge: < 2.5 kPa\n\n**Entretien:**\nInspectez tous les 10 000 km. Remplacez si sale ou endommagé. Nettoyez les filtres réutilisables selon instructions.",
+    "name" : "Filtre A Air Sport",
+    "shortDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.",
+    "tags" : [
+      "filtration",
+      "performance",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-carburant-filtre-carburant-diesel-filtre-carburant-diesel",
+    "images" : [
+      "filtres\/filtre a carburant\/Filtre carburant diesel\/téléchargement (1).jpeg",
+      "filtres\/filtre a carburant\/Filtre carburant diesel\/téléchargement (5).jpeg",
+      "filtres\/filtre a carburant\/Filtre carburant diesel\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à carburant protège le système d'injection en retenant les impuretés et l'eau présentes dans le carburant.\n\n**Spécifications techniques:**\n• Type: Essence, Diesel, Haute Pression\n• Efficacité: 99%+ particules > 3μm\n• Durée de vie: 30 000-60 000 km\n• Pression max: 3-6 bar (essence), 10-15 bar (diesel)\n\n**Entretien:**\nRemplacez selon les préconisations constructeur. Pour diesel, vérifiez le séparateur d'eau. Ne jamais rouler avec un filtre encrassé.",
+    "name" : "Filtre Carburant Diesel",
+    "shortDescription" : "Le filtre à carburant protège le système d'injection en retenant les impuretés et l'eau présentes dans le carburant.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-carburant-filtre-carburant-essence-filtre-carburant-essence",
+    "images" : [
+      "filtres\/filtre a carburant\/Filtre carburant essence\/téléchargement (1).jpeg",
+      "filtres\/filtre a carburant\/Filtre carburant essence\/téléchargement (2).jpeg",
+      "filtres\/filtre a carburant\/Filtre carburant essence\/téléchargement (3).jpeg",
+      "filtres\/filtre a carburant\/Filtre carburant essence\/téléchargement (4).jpeg",
+      "filtres\/filtre a carburant\/Filtre carburant essence\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à carburant protège le système d'injection en retenant les impuretés et l'eau présentes dans le carburant.\n\n**Spécifications techniques:**\n• Type: Essence, Diesel, Haute Pression\n• Efficacité: 99%+ particules > 3μm\n• Durée de vie: 30 000-60 000 km\n• Pression max: 3-6 bar (essence), 10-15 bar (diesel)\n\n**Entretien:**\nRemplacez selon les préconisations constructeur. Pour diesel, vérifiez le séparateur d'eau. Ne jamais rouler avec un filtre encrassé.",
+    "name" : "Filtre Carburant Essence",
+    "shortDescription" : "Le filtre à carburant protège le système d'injection en retenant les impuretés et l'eau présentes dans le carburant.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-carburant-filtre-haute-pression-injection-directe-filtre-haute-pression-injection-directe",
+    "images" : [
+      "filtres\/filtre a carburant\/Filtre haute pression (injection directe)\/téléchargement (2).jpeg",
+      "filtres\/filtre a carburant\/Filtre haute pression (injection directe)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Filtre Haute Pression (Injection Directe)",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-carburant-filtre-integre-a-la-pompe-filtre-integre-a-la-pompe",
+    "images" : [
+      "filtres\/filtre a carburant\/Filtre intégré à la pompe\/téléchargement (1).jpeg",
+      "filtres\/filtre a carburant\/Filtre intégré à la pompe\/téléchargement (2).jpeg",
+      "filtres\/filtre a carburant\/Filtre intégré à la pompe\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Filtre Intégré À La Pompe",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-air-filtre-a-air-cabine-airbox-oem-filtre-a-air-cabine-airbox-oem",
+    "images" : [
+      "filtres\/filtre a air\/Filtre à air cabine (Airbox OEM)\/téléchargement (3).jpeg",
+      "filtres\/filtre a air\/Filtre à air cabine (Airbox OEM)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.\n\n**Spécifications techniques:**\n• Type: Papier, Mousse, Conique, Sport\n• Efficacité: 99%+ particules > 5μm\n• Durée de vie: 15 000-30 000 km\n• Perte de charge: < 2.5 kPa\n\n**Entretien:**\nInspectez tous les 10 000 km. Remplacez si sale ou endommagé. Nettoyez les filtres réutilisables selon instructions.",
+    "name" : "Filtre À Air Cabine (Airbox Oem)",
+    "shortDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-air-filtre-a-air-“cold-air-intake”-filtre-a-air-“cold-air-intake”",
+    "images" : [
+      "filtres\/filtre a air\/Filtre à air “Cold Air Intake”\/téléchargement (1).jpeg",
+      "filtres\/filtre a air\/Filtre à air “Cold Air Intake”\/téléchargement (2).jpeg",
+      "filtres\/filtre a air\/Filtre à air “Cold Air Intake”\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.\n\n**Spécifications techniques:**\n• Type: Papier, Mousse, Conique, Sport\n• Efficacité: 99%+ particules > 5μm\n• Durée de vie: 15 000-30 000 km\n• Perte de charge: < 2.5 kPa\n\n**Entretien:**\nInspectez tous les 10 000 km. Remplacez si sale ou endommagé. Nettoyez les filtres réutilisables selon instructions.",
+    "name" : "Filtre À Air “Cold Air Intake”",
+    "shortDescription" : "Le filtre à air protège le moteur en retenant les particules et impuretés présentes dans l'air d'admission.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-huile-filtre-a-huile-haute-performance-filtre-a-huile-haute-performance",
+    "images" : [
+      "filtres\/filtre a huile\/Filtre à huile haute performance\/téléchargement (1).jpeg",
+      "filtres\/filtre a huile\/Filtre à huile haute performance\/téléchargement (3).jpeg",
+      "filtres\/filtre a huile\/Filtre à huile haute performance\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.\n\n**Spécifications techniques:**\n• Type: Cartouche, Spin-on, Métallique\n• Efficacité: 99%+ particules > 20μm\n• Durée de vie: 10 000-15 000 km\n• Pression max: 10-15 bar\n\n**Entretien:**\nRemplacez à chaque vidange d'huile. Utilisez un filtre de qualité. Vérifiez le joint d'étanchéité avant installation.",
+    "name" : "Filtre À Huile Haute Performance",
+    "shortDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.",
+    "tags" : [
+      "filtration",
+      "performance",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-huile-filtre-a-huile-metallique-reutilisable-filtre-a-huile-metallique-reutilisable",
+    "images" : [
+      "filtres\/filtre a huile\/Filtre à huile métallique réutilisable\/téléchargement (1).jpeg",
+      "filtres\/filtre a huile\/Filtre à huile métallique réutilisable\/téléchargement (2).jpeg",
+      "filtres\/filtre a huile\/Filtre à huile métallique réutilisable\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.\n\n**Spécifications techniques:**\n• Type: Cartouche, Spin-on, Métallique\n• Efficacité: 99%+ particules > 20μm\n• Durée de vie: 10 000-15 000 km\n• Pression max: 10-15 bar\n\n**Entretien:**\nRemplacez à chaque vidange d'huile. Utilisez un filtre de qualité. Vérifiez le joint d'étanchéité avant installation.",
+    "name" : "Filtre À Huile Métallique Réutilisable",
+    "shortDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-huile-filtre-a-huile-spin-on-a-visser-filtre-a-huile-spin-on-a-visser",
+    "images" : [
+      "filtres\/filtre a huile\/Filtre à huile spin-on (à visser)\/téléchargement (1).jpeg",
+      "filtres\/filtre a huile\/Filtre à huile spin-on (à visser)\/téléchargement (2).jpeg",
+      "filtres\/filtre a huile\/Filtre à huile spin-on (à visser)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.\n\n**Spécifications techniques:**\n• Type: Cartouche, Spin-on, Métallique\n• Efficacité: 99%+ particules > 20μm\n• Durée de vie: 10 000-15 000 km\n• Pression max: 10-15 bar\n\n**Entretien:**\nRemplacez à chaque vidange d'huile. Utilisez un filtre de qualité. Vérifiez le joint d'étanchéité avant installation.",
+    "name" : "Filtre À Huile Spin-On (À Visser)",
+    "shortDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-huile-filtre-a-huile-a-cartouche-filtre-a-huile-a-cartouche",
+    "images" : [
+      "filtres\/filtre a huile\/Filtre à huile à cartouche\/téléchargement (1).jpeg",
+      "filtres\/filtre a huile\/Filtre à huile à cartouche\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.\n\n**Spécifications techniques:**\n• Type: Cartouche, Spin-on, Métallique\n• Efficacité: 99%+ particules > 20μm\n• Durée de vie: 10 000-15 000 km\n• Pression max: 10-15 bar\n\n**Entretien:**\nRemplacez à chaque vidange d'huile. Utilisez un filtre de qualité. Vérifiez le joint d'étanchéité avant installation.",
+    "name" : "Filtre À Huile À Cartouche",
+    "shortDescription" : "Le filtre à huile élimine les impuretés et particules métalliques de l'huile moteur pour protéger les composants internes.",
+    "tags" : [
+      "filtration",
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-fusibles-fusibles",
+    "images" : [
+      "systeme electrique\/fusibles\/téléchargement (1).jpeg",
+      "systeme electrique\/fusibles\/téléchargement (2).jpeg",
+      "systeme electrique\/fusibles\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Fusibles",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-hitachi-lr1110-701-hitachi-lr1110-701",
+    "images" : [
+      "moteur\/alternateur\/Hitachi LR1110-701\/infiniti (3).jpeg",
+      "moteur\/alternateur\/Hitachi LR1110-701\/nissan.jpeg",
+      "moteur\/alternateur\/Hitachi LR1110-701\/nissant.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Hitachi Lr1110-701",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-batterie-lithium-ion-lithium-ion",
+    "images" : [
+      "systeme electrique\/batterie\/Lithium-Ion\/téléchargement (1).jpeg",
+      "systeme electrique\/batterie\/Lithium-Ion\/téléchargement (4).jpeg",
+      "systeme electrique\/batterie\/Lithium-Ion\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Lithium-Ion",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-magneti-marelli-063341217010-magneti-marelli-063341217010",
+    "images" : [
+      "moteur\/alternateur\/Magneti Marelli 063341217010\/téléchargement (1).jpeg",
+      "moteur\/alternateur\/Magneti Marelli 063341217010\/téléchargement (2).jpeg",
+      "moteur\/alternateur\/Magneti Marelli 063341217010\/téléchargement (3).jpeg",
+      "moteur\/alternateur\/Magneti Marelli 063341217010\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Magneti Marelli 063341217010",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-mitsubishi-a3tg0491-mitsubishi-a3tg0491",
+    "images" : [
+      "moteur\/alternateur\/Mitsubishi A3TG0491\/téléchargement (1).jpeg",
+      "moteur\/alternateur\/Mitsubishi A3TG0491\/téléchargement (4).jpeg",
+      "moteur\/alternateur\/Mitsubishi A3TG0491\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Mitsubishi A3Tg0491",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-moteurs-moteur-a-essence-moteur-a-essence",
+    "images" : [
+      "moteur\/moteurs\/moteur a essence\/téléchargement (1).jpeg",
+      "moteur\/moteurs\/moteur a essence\/téléchargement (2).jpeg",
+      "moteur\/moteurs\/moteur a essence\/téléchargement (4).jpeg",
+      "moteur\/moteurs\/moteur a essence\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Moteur A Essence",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-moteurs-moteur-diesel-moteur-diesel",
+    "images" : [
+      "moteur\/moteurs\/moteur diesel\/téléchargement (1).jpeg",
+      "moteur\/moteurs\/moteur diesel\/téléchargement (3).jpeg",
+      "moteur\/moteurs\/moteur diesel\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Moteur Diesel",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-moteurs-moteur-electrique-moteur-electrique",
+    "images" : [
+      "moteur\/moteurs\/moteur eléctrique\/téléchargement (2).jpeg",
+      "moteur\/moteurs\/moteur eléctrique\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Moteur Eléctrique",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-moteurs-moteur-hybride-moteur-hybride",
+    "images" : [
+      "moteur\/moteurs\/moteur hybride\/téléchargement (1).jpeg",
+      "moteur\/moteurs\/moteur hybride\/téléchargement (3).jpeg",
+      "moteur\/moteurs\/moteur hybride\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Moteur Hybride",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-moteurs-moteur-turbocompresse-moteur-turbocompresse",
+    "images" : [
+      "moteur\/moteurs\/moteur turbocompressé\/téléchargement (1).jpeg",
+      "moteur\/moteurs\/moteur turbocompressé\/téléchargement (2).jpeg",
+      "moteur\/moteurs\/moteur turbocompressé\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.\n\n**Spécifications techniques:**\n• Type: Simple, Twin-Scroll, Variable Geometry\n• Pression: 0.8-2.5 bar\n• Régime max: 100 000-200 000 rpm\n• Durée de vie: 150 000-200 000 km\n\n**Entretien:**\nChangez l'huile moteur régulièrement (tous les 10 000 km). Laissez refroidir après utilisation intensive. Vérifiez les durites et joints.",
+    "name" : "Moteur Turbocompressé",
+    "shortDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.",
+    "tags" : [
+      "moteur",
+      "suralimentation"
+    ]
+  },
+  {
+    "category" : "Suralimentation",
+    "id" : "turbo-twin-turbo-parallel-twin-turbo-parallel-twin-turbo",
+    "images" : [
+      "turbo\/twin turbo\/parallel twin turbo\/téléchargement (2).jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.\n\n**Spécifications techniques:**\n• Type: Simple, Twin-Scroll, Variable Geometry\n• Pression: 0.8-2.5 bar\n• Régime max: 100 000-200 000 rpm\n• Durée de vie: 150 000-200 000 km\n\n**Entretien:**\nChangez l'huile moteur régulièrement (tous les 10 000 km). Laissez refroidir après utilisation intensive. Vérifiez les durites et joints.",
+    "name" : "Parallel Twin Turbo",
+    "shortDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.",
+    "tags" : [
+      "suralimentation",
+      "suralimentation"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "systeme-electrique-batterie-plomb-acide-classique-plomb-acide-classique",
+    "images" : [
+      "systeme electrique\/batterie\/Plomb-acide classique\/téléchargement (1).jpeg",
+      "systeme electrique\/batterie\/Plomb-acide classique\/téléchargement (2).jpeg",
+      "systeme electrique\/batterie\/Plomb-acide classique\/téléchargement (7).jpeg",
+      "systeme electrique\/batterie\/Plomb-acide classique\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Plomb-Acide Classique",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "système électrique"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "pompe-a-eau-pompe-a-eau-mecanique-pompe-a-eau-mecanique",
+    "images" : [
+      "pompe a eau\/Pompe à eau mécanique\/téléchargement (1).jpeg",
+      "pompe a eau\/Pompe à eau mécanique\/téléchargement (2).jpeg",
+      "pompe a eau\/Pompe à eau mécanique\/téléchargement (4).jpeg",
+      "pompe a eau\/Pompe à eau mécanique\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "La pompe à eau fait circuler le liquide de refroidissement dans le système pour maintenir la température optimale du moteur.\n\n**Spécifications techniques:**\n• Type: Mécanique ou Électrique\n• Débit: 50-120 L\/min\n• Température max: 120°C\n• Durée de vie: 80 000-120 000 km\n\n**Entretien:**\nVérifiez les fuites régulièrement. Remplacez la pompe avec la courroie de distribution. Contrôlez le roulement tous les 2 ans.",
+    "name" : "Pompe À Eau Mécanique",
+    "shortDescription" : "La pompe à eau fait circuler le liquide de refroidissement dans le système pour maintenir la température optimale du moteur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "pompe-a-eau-pompe-a-eau-a-double-debit-pompe-a-eau-a-double-debit",
+    "images" : [
+      "pompe a eau\/Pompe à eau à double débit\/téléchargement (1).jpeg",
+      "pompe a eau\/Pompe à eau à double débit\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "La pompe à eau fait circuler le liquide de refroidissement dans le système pour maintenir la température optimale du moteur.\n\n**Spécifications techniques:**\n• Type: Mécanique ou Électrique\n• Débit: 50-120 L\/min\n• Température max: 120°C\n• Durée de vie: 80 000-120 000 km\n\n**Entretien:**\nVérifiez les fuites régulièrement. Remplacez la pompe avec la courroie de distribution. Contrôlez le roulement tous les 2 ans.",
+    "name" : "Pompe À Eau À Double Débit",
+    "shortDescription" : "La pompe à eau fait circuler le liquide de refroidissement dans le système pour maintenir la température optimale du moteur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Système électrique",
+    "id" : "pompe-a-eau-pompe-a-eau-electrique-pompe-a-eau-electrique",
+    "images" : [
+      "pompe a eau\/Pompe à eau électrique\/images.jpeg",
+      "pompe a eau\/Pompe à eau électrique\/téléchargement (3).jpeg",
+      "pompe a eau\/Pompe à eau électrique\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "La pompe à eau fait circuler le liquide de refroidissement dans le système pour maintenir la température optimale du moteur.\n\n**Spécifications techniques:**\n• Type: Mécanique ou Électrique\n• Débit: 50-120 L\/min\n• Température max: 120°C\n• Durée de vie: 80 000-120 000 km\n\n**Entretien:**\nVérifiez les fuites régulièrement. Remplacez la pompe avec la courroie de distribution. Contrôlez le roulement tous les 2 ans.",
+    "name" : "Pompe À Eau Électrique",
+    "shortDescription" : "La pompe à eau fait circuler le liquide de refroidissement dans le système pour maintenir la température optimale du moteur.",
+    "tags" : [
+      "système électrique",
+      "électrique"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-prestolite-avi160p-prestolite-avi160p",
+    "images" : [
+      "moteur\/alternateur\/Prestolite AVi160P\/téléchargement (1).jpeg",
+      "moteur\/alternateur\/Prestolite AVi160P\/téléchargement (2).jpeg",
+      "moteur\/alternateur\/Prestolite AVi160P\/téléchargement (3).jpeg",
+      "moteur\/alternateur\/Prestolite AVi160P\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Prestolite Avi160P",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "radiateur-de-chauffage-radiateur-de-chauffage",
+    "images" : [
+      "Radiateur de chauffage\/téléchargement (1).jpeg",
+      "Radiateur de chauffage\/téléchargement (2).jpeg",
+      "Radiateur de chauffage\/téléchargement (3).jpeg",
+      "Radiateur de chauffage\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.\n\n**Spécifications techniques:**\n• Matériau: Aluminium, Cuivre ou Plastique\n• Température de fonctionnement: 80-100°C\n• Pression: 1.0-1.5 bar\n• Durée de vie: 8-12 ans\n\n**Entretien:**\nVérifiez régulièrement le niveau de liquide de refroidissement. Nettoyez les ailettes tous les 2 ans. Remplacez si fuite ou corrosion visible.",
+    "name" : "Radiateur De Chauffage",
+    "shortDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "radiateur-radiateur-en-aluminium-radiateur-en-aluminium",
+    "images" : [
+      "radiateur\/radiateur en aluminium\/téléchargement (1).jpeg",
+      "radiateur\/radiateur en aluminium\/téléchargement (2).jpeg",
+      "radiateur\/radiateur en aluminium\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.\n\n**Spécifications techniques:**\n• Matériau: Aluminium, Cuivre ou Plastique\n• Température de fonctionnement: 80-100°C\n• Pression: 1.0-1.5 bar\n• Durée de vie: 8-12 ans\n\n**Entretien:**\nVérifiez régulièrement le niveau de liquide de refroidissement. Nettoyez les ailettes tous les 2 ans. Remplacez si fuite ou corrosion visible.",
+    "name" : "Radiateur En Aluminium",
+    "shortDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "radiateur-radiateur-en-cuivre-radiateur-en-cuivre",
+    "images" : [
+      "radiateur\/radiateur en cuivre\/téléchargement (3).jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.\n\n**Spécifications techniques:**\n• Matériau: Aluminium, Cuivre ou Plastique\n• Température de fonctionnement: 80-100°C\n• Pression: 1.0-1.5 bar\n• Durée de vie: 8-12 ans\n\n**Entretien:**\nVérifiez régulièrement le niveau de liquide de refroidissement. Nettoyez les ailettes tous les 2 ans. Remplacez si fuite ou corrosion visible.",
+    "name" : "Radiateur En Cuivre",
+    "shortDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "radiateur-radiateur-en-plastique-radiateur-en-plastique",
+    "images" : [
+      "radiateur\/radiateur en plastique\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.\n\n**Spécifications techniques:**\n• Matériau: Aluminium, Cuivre ou Plastique\n• Température de fonctionnement: 80-100°C\n• Pression: 1.0-1.5 bar\n• Durée de vie: 8-12 ans\n\n**Entretien:**\nVérifiez régulièrement le niveau de liquide de refroidissement. Nettoyez les ailettes tous les 2 ans. Remplacez si fuite ou corrosion visible.",
+    "name" : "Radiateur En Plastique",
+    "shortDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Suralimentation",
+    "id" : "turbo-twin-turbo-sequential-twin-turbo-sequential-twin-turbo",
+    "images" : [
+      "turbo\/twin turbo\/sequential twin turbo\/téléchargement (1).jpeg",
+      "turbo\/twin turbo\/sequential twin turbo\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.\n\n**Spécifications techniques:**\n• Type: Simple, Twin-Scroll, Variable Geometry\n• Pression: 0.8-2.5 bar\n• Régime max: 100 000-200 000 rpm\n• Durée de vie: 150 000-200 000 km\n\n**Entretien:**\nChangez l'huile moteur régulièrement (tous les 10 000 km). Laissez refroidir après utilisation intensive. Vérifiez les durites et joints.",
+    "name" : "Sequential Twin Turbo",
+    "shortDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.",
+    "tags" : [
+      "suralimentation",
+      "suralimentation"
+    ]
+  },
+  {
+    "category" : "Filtration",
+    "id" : "filtres-filtre-a-carburant-separateur-d’eau-diesel-separateur-d’eau-diesel",
+    "images" : [
+      "filtres\/filtre a carburant\/Séparateur d’eau (diesel)\/téléchargement (1).jpeg",
+      "filtres\/filtre a carburant\/Séparateur d’eau (diesel)\/téléchargement (3).jpeg",
+      "filtres\/filtre a carburant\/Séparateur d’eau (diesel)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Séparateur D’eau (Diesel)",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "filtration"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "thermostat-thermostat-standard-mechanical--wax-pellet-thermostat-standard-mechanical--wax-pellet",
+    "images" : [
+      "thermostat\/Thermostat standard (Mechanical  Wax Pellet)\/téléchargement (1).jpeg",
+      "thermostat\/Thermostat standard (Mechanical  Wax Pellet)\/téléchargement (2).jpeg",
+      "thermostat\/Thermostat standard (Mechanical  Wax Pellet)\/téléchargement (3).jpeg",
+      "thermostat\/Thermostat standard (Mechanical  Wax Pellet)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le thermostat régule la température du moteur en contrôlant le flux de liquide de refroidissement vers le radiateur.\n\n**Spécifications techniques:**\n• Type: Mécanique ou Électronique\n• Température d'ouverture: 82-95°C\n• Plage de fonctionnement: 80-110°C\n• Durée de vie: 5-7 ans\n\n**Entretien:**\nTestez l'ouverture tous les 2 ans. Remplacez si moteur surchauffe ou ne chauffe pas. Vérifiez le joint d'étanchéité.",
+    "name" : "Thermostat Standard (Mechanical Wax Pellet)",
+    "shortDescription" : "Le thermostat régule la température du moteur en contrôlant le flux de liquide de refroidissement vers le radiateur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "thermostat-thermostat-a-ouverture-rapide-high-flow--performance-thermostat-a-ouverture-rapide-high-flow--performance",
+    "images" : [
+      "thermostat\/Thermostat à ouverture rapide (High-Flow  Performance)\/téléchargement (1).jpeg",
+      "thermostat\/Thermostat à ouverture rapide (High-Flow  Performance)\/téléchargement (2).jpeg",
+      "thermostat\/Thermostat à ouverture rapide (High-Flow  Performance)\/téléchargement (3).jpeg",
+      "thermostat\/Thermostat à ouverture rapide (High-Flow  Performance)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le thermostat régule la température du moteur en contrôlant le flux de liquide de refroidissement vers le radiateur.\n\n**Spécifications techniques:**\n• Type: Mécanique ou Électronique\n• Température d'ouverture: 82-95°C\n• Plage de fonctionnement: 80-110°C\n• Durée de vie: 5-7 ans\n\n**Entretien:**\nTestez l'ouverture tous les 2 ans. Remplacez si moteur surchauffe ou ne chauffe pas. Vérifiez le joint d'étanchéité.",
+    "name" : "Thermostat À Ouverture Rapide (High-Flow Performance)",
+    "shortDescription" : "Le thermostat régule la température du moteur en contrôlant le flux de liquide de refroidissement vers le radiateur.",
+    "tags" : [
+      "refroidissement",
+      "performance"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "thermostat-thermostat-electronique-electronic--e-throttle-thermostat-electronique-electronic--e-throttle",
+    "images" : [
+      "thermostat\/Thermostat électronique (Electronic  E-Throttle)\/téléchargement (4).jpeg",
+      "thermostat\/Thermostat électronique (Electronic  E-Throttle)\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le thermostat régule la température du moteur en contrôlant le flux de liquide de refroidissement vers le radiateur.\n\n**Spécifications techniques:**\n• Type: Mécanique ou Électronique\n• Température d'ouverture: 82-95°C\n• Plage de fonctionnement: 80-110°C\n• Durée de vie: 5-7 ans\n\n**Entretien:**\nTestez l'ouverture tous les 2 ans. Remplacez si moteur surchauffe ou ne chauffe pas. Vérifiez le joint d'étanchéité.",
+    "name" : "Thermostat Électronique (Electronic E-Throttle)",
+    "shortDescription" : "Le thermostat régule la température du moteur en contrôlant le flux de liquide de refroidissement vers le radiateur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Suralimentation",
+    "id" : "turbo-turbo-simple-turbo-simple",
+    "images" : [
+      "turbo\/turbo simple\/téléchargement (1).jpeg",
+      "turbo\/turbo simple\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.\n\n**Spécifications techniques:**\n• Type: Simple, Twin-Scroll, Variable Geometry\n• Pression: 0.8-2.5 bar\n• Régime max: 100 000-200 000 rpm\n• Durée de vie: 150 000-200 000 km\n\n**Entretien:**\nChangez l'huile moteur régulièrement (tous les 10 000 km). Laissez refroidir après utilisation intensive. Vérifiez les durites et joints.",
+    "name" : "Turbo Simple",
+    "shortDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.",
+    "tags" : [
+      "suralimentation",
+      "suralimentation"
+    ]
+  },
+  {
+    "category" : "Suralimentation",
+    "id" : "turbo-twin-scroll-turbo-twin-scroll-turbo",
+    "images" : [
+      "turbo\/twin scroll turbo\/téléchargement (1).jpeg",
+      "turbo\/twin scroll turbo\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.\n\n**Spécifications techniques:**\n• Type: Simple, Twin-Scroll, Variable Geometry\n• Pression: 0.8-2.5 bar\n• Régime max: 100 000-200 000 rpm\n• Durée de vie: 150 000-200 000 km\n\n**Entretien:**\nChangez l'huile moteur régulièrement (tous les 10 000 km). Laissez refroidir après utilisation intensive. Vérifiez les durites et joints.",
+    "name" : "Twin Scroll Turbo",
+    "shortDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.",
+    "tags" : [
+      "suralimentation",
+      "suralimentation"
+    ]
+  },
+  {
+    "category" : "Suralimentation",
+    "id" : "turbo-twin-turbo-twin-turbo",
+    "images" : [
+      "turbo\/twin turbo\/téléchargement (2).jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.\n\n**Spécifications techniques:**\n• Type: Simple, Twin-Scroll, Variable Geometry\n• Pression: 0.8-2.5 bar\n• Régime max: 100 000-200 000 rpm\n• Durée de vie: 150 000-200 000 km\n\n**Entretien:**\nChangez l'huile moteur régulièrement (tous les 10 000 km). Laissez refroidir après utilisation intensive. Vérifiez les durites et joints.",
+    "name" : "Twin Turbo",
+    "shortDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.",
+    "tags" : [
+      "suralimentation",
+      "suralimentation"
+    ]
+  },
+  {
+    "category" : "Moteur",
+    "id" : "moteur-alternateur-valeo-tg17c030-valeo-tg17c030",
+    "images" : [
+      "moteur\/alternateur\/Valeo TG17C030\/téléchargement (1).jpeg",
+      "moteur\/alternateur\/Valeo TG17C030\/téléchargement (2).jpeg",
+      "moteur\/alternateur\/Valeo TG17C030\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.\n\n**Spécifications techniques:**\n• Spécifications techniques disponibles sur demande\n\n**Entretien:**\nSuivez les préconisations du constructeur pour l'entretien de cette pièce.",
+    "name" : "Valeo Tg17C030",
+    "shortDescription" : "Pièce automobile essentielle pour le bon fonctionnement du véhicule.",
+    "tags" : [
+      "moteur"
+    ]
+  },
+  {
+    "category" : "Suralimentation",
+    "id" : "turbo-variable-geometry-turbo-variable-geometry-turbo",
+    "images" : [
+      "turbo\/variable geometry turbo\/téléchargement (2).jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.\n\n**Spécifications techniques:**\n• Type: Simple, Twin-Scroll, Variable Geometry\n• Pression: 0.8-2.5 bar\n• Régime max: 100 000-200 000 rpm\n• Durée de vie: 150 000-200 000 km\n\n**Entretien:**\nChangez l'huile moteur régulièrement (tous les 10 000 km). Laissez refroidir après utilisation intensive. Vérifiez les durites et joints.",
+    "name" : "Variable Geometry Turbo",
+    "shortDescription" : "Le turbo augmente la puissance du moteur en comprimant l'air d'admission, permettant plus d'oxygène pour la combustion.",
+    "tags" : [
+      "suralimentation",
+      "suralimentation"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "vase-d’expansion-vase-d’expansion",
+    "images" : [
+      "Vase d’expansion\/téléchargement (1).jpeg",
+      "Vase d’expansion\/téléchargement (2).jpeg",
+      "Vase d’expansion\/téléchargement (3).jpeg",
+      "Vase d’expansion\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le vase d'expansion permet au liquide de refroidissement de se dilater sans créer de surpression dans le système.\n\n**Spécifications techniques:**\n• Capacité: 1-3 litres\n• Pression: 0.5-1.5 bar\n• Température max: 120°C\n• Durée de vie: 8-10 ans\n\n**Entretien:**\nVérifiez le niveau régulièrement. Contrôlez l'étanchéité du bouchon. Remplacez si fissure ou fuite visible.",
+    "name" : "Vase D’expansion",
+    "shortDescription" : "Le vase d'expansion permet au liquide de refroidissement de se dilater sans créer de surpression dans le système.",
+    "tags" : [
+      "refroidissement"
+    ]
+  },
+  {
+    "category" : "Refroidissement",
+    "id" : "ventilateur-de-radiateur-ventilateur-de-radiateur",
+    "images" : [
+      "Ventilateur de radiateur\/téléchargement (1).jpeg",
+      "Ventilateur de radiateur\/téléchargement (2).jpeg",
+      "Ventilateur de radiateur\/téléchargement.jpeg"
+    ],
+    "lastUpdated" : "2025-11-30T22:03:46Z",
+    "longDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.\n\n**Spécifications techniques:**\n• Matériau: Aluminium, Cuivre ou Plastique\n• Température de fonctionnement: 80-100°C\n• Pression: 1.0-1.5 bar\n• Durée de vie: 8-12 ans\n\n**Entretien:**\nVérifiez régulièrement le niveau de liquide de refroidissement. Nettoyez les ailettes tous les 2 ans. Remplacez si fuite ou corrosion visible.",
+    "name" : "Ventilateur De Radiateur",
+    "shortDescription" : "Le radiateur est un échangeur de chaleur essentiel du système de refroidissement. Il dissipe la chaleur du liquide de refroidissement avant qu'il ne retourne au moteur.",
+    "tags" : [
+      "refroidissement"
+    ]
+  }
+]

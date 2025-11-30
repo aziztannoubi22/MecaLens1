@@ -1,0 +1,1709 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		425DD9C52EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F82EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DD9C62EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8ED2EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DD9C72EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD90B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DD9C82EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8EC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9C92EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9472EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DD9CA2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9B62EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9CB2EDCEEF0006BCC41 /* téléchargement (5).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D02EDCEEF0006BCC41 /* téléchargement (5).jpeg */; };
+		425DD9CC2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9B32EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9CD2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD90A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9CE2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9342EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9CF2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD91A2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9D02EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9302EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9D12EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F42EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9D22EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9522EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DD9D32EDCEEF0006BCC41 /* altvwpolo5.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9412EDCEEF0006BCC41 /* altvwpolo5.jpeg */; };
+		425DD9D42EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9AB2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9D52EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD98C2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9D62EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F12EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9D72EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9122EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9D82EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9312EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DD9D92EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8CD2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9DA2EDCEEF0006BCC41 /* nissant.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9282EDCEEF0006BCC41 /* nissant.jpeg */; };
+		425DD9DB2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9392EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9DC2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD95B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9DD2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9612EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9DE2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9A62EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9DF2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD93A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9E02EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9722EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9E12EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8FE2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9E22EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD92B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9E32EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9712EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9E42EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F62EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9E52EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F52EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9E62EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD97C2EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DD9E72EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9942EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9E82EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD94E2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9E92EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9502EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9EA2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD94A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9EB2EDCEEF0006BCC41 /* altpg2063.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9402EDCEEF0006BCC41 /* altpg2063.jpeg */; };
+		425DD9EC2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD98D2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9ED2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E82EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9EE2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9772EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9EF2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD96B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DD9F02EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9492EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9F12EDCEEF0006BCC41 /* téléchargement (6).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D12EDCEEF0006BCC41 /* téléchargement (6).jpeg */; };
+		425DD9F22EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9732EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DD9F32EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9642EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DD9F42EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9922EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9F52EDCEEF0006BCC41 /* altpg2062.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD93F2EDCEEF0006BCC41 /* altpg2062.jpeg */; };
+		425DD9F62EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9C12EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9F72EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9A72EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9F82EDCEEF0006BCC41 /* nissan.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9272EDCEEF0006BCC41 /* nissan.jpeg */; };
+		425DD9F92EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E32EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9FA2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9B42EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DD9FB2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9092EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9FC2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E42EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9FD2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9062EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DD9FE2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8FB2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DD9FF2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8FF2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA002EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9982EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA012EDCEEF0006BCC41 /* téléchargement (5).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F22EDCEEF0006BCC41 /* téléchargement (5).jpeg */; };
+		425DDA022EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9912EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA032EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9692EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA042EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8FA2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA052EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9442EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA062EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9072EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA072EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8EB2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA082EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9A52EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA092EDCEEF0006BCC41 /* altvwpolo52.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9422EDCEEF0006BCC41 /* altvwpolo52.jpeg */; };
+		425DDA0A2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9752EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA0B2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D42EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA0C2EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8CF2EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DDA0D2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD90D2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA0E2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD95F2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA0F2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9992EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA102EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD99F2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA112EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9562EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA122EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E02EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA132EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9112EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA142EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9022EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA152EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9A22EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA162EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9212EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA172EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9032EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA182EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E92EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA192EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9242EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA1A2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9542EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA1B2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9682EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA1C2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD91D2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA1D2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9A02EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA1E2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9A82EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA1F2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9AF2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA202EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9C02EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA212EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD90E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA222EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E22EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA232EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9C22EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA242EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9872EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA252EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9222EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA262EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD92A2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA272EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9BB2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA282EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9232EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA292EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9BC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA2A2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9132EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA2B2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9512EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA2C2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9862EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA2D2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D72EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA2E2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9462EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA2F2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD91E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA302EDCEEF0006BCC41 /* images.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD95D2EDCEEF0006BCC41 /* images.jpeg */; };
+		425DDA312EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E72EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA322EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9702EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA332EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9622EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA342EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8FD2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA352EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD92C2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA362EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD95E2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA372EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD92F2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA382EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9802EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA392EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9B82EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA3A2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9902EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA3B2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD93B2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA3C2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD97B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA3D2EDCEEF0006BCC41 /* téléchargement (7).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9812EDCEEF0006BCC41 /* téléchargement (7).jpeg */; };
+		425DDA3E2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9332EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA3F2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD94D2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA402EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9192EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA412EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD99D2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA422EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD99E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA432EDCEEF0006BCC41 /* infiniti (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9262EDCEEF0006BCC41 /* infiniti (3).jpeg */; };
+		425DDA442EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9BE2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA452EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9362EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA462EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D32EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA472EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9632EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA482EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D92EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA492EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9182EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA4A2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8CB2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA4B2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8DF2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA4C2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD96D2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA4D2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9AC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA4E2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9782EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA4F2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8CC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA502EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F02EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA512EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD91F2EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DDA522EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9012EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA532EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8E62EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA542EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D52EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DDA552EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9352EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA562EDCEEF0006BCC41 /* alternateurgeneral.webp in Resources */ = {isa = PBXBuildFile; fileRef = 425DD93D2EDCEEF0006BCC41 /* alternateurgeneral.webp */; };
+		425DDA572EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD99A2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA582EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9AE2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA592EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD97F2EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA5A2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9672EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA5B2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9B12EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA5C2EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD90F2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA5D2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9762EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA5E2EDCEEF0006BCC41 /* téléchargement (4).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9A32EDCEEF0006BCC41 /* téléchargement (4).jpeg */; };
+		425DDA5F2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8DC2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA602EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9BD2EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA612EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8DE2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA622EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9452EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA632EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD92D2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA642EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD95A2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA652EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8D82EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA662EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD98E2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA672EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9892EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA682EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD97E2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA692EDCEEF0006BCC41 /* téléchargement (2).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9952EDCEEF0006BCC41 /* téléchargement (2).jpeg */; };
+		425DDA6A2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD97A2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA6B2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8F72EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA6C2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8CE2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA6D2EDCEEF0006BCC41 /* téléchargement (3).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD94B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */; };
+		425DDA6E2EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9552EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA6F2EDCEEF0006BCC41 /* téléchargement.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD8DB2EDCEEF0006BCC41 /* téléchargement.jpeg */; };
+		425DDA702EDCEEF0006BCC41 /* téléchargement (1).jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 425DD9842EDCEEF0006BCC41 /* téléchargement (1).jpeg */; };
+		425DDA712EDCEEF0006BCC41 /* altpeugeot206.webp in Resources */ = {isa = PBXBuildFile; fileRef = 425DD93E2EDCEEF0006BCC41 /* altpeugeot206.webp */; };
+		D8311C1A2ED4849100DADB7C /* NotificationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8311C192ED4849100DADB7C /* NotificationStore.swift */; };
+		D8311C1D2ED484C500DADB7C /* NewsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8311C1C2ED484C500DADB7C /* NewsService.swift */; };
+		D8311C1F2ED484E300DADB7C /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8311C1E2ED484E300DADB7C /* NotificationsView.swift */; };
+		D8311C212ED4851D00DADB7C /* NewsRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8311C202ED4851D00DADB7C /* NewsRowView.swift */; };
+		D8311C232ED4853F00DADB7C /* NewsCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8311C222ED4853F00DADB7C /* NewsCarouselView.swift */; };
+		D8783B5C2EC4E85F00157731 /* mecaLens1App.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B5B2EC4E85F00157731 /* mecaLens1App.swift */; };
+		D8783B5E2EC4E85F00157731 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B5D2EC4E85F00157731 /* ContentView.swift */; };
+		D8783B602EC4E86000157731 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8783B5F2EC4E86000157731 /* Assets.xcassets */; };
+		D8783B632EC4E86000157731 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8783B622EC4E86000157731 /* Preview Assets.xcassets */; };
+		D8783B682EC4E86000157731 /* mecaLens1.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D8783B662EC4E86000157731 /* mecaLens1.xcdatamodeld */; };
+		D8783B722EC4EB5E00157731 /* UserManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B712EC4EB5E00157731 /* UserManager.swift */; };
+		D8783B762EC4EB8800157731 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B752EC4EB8800157731 /* PersistenceController.swift */; };
+		D8783B782EC4ED1B00157731 /* forgotPasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B772EC4ED1B00157731 /* forgotPasswordView.swift */; };
+		D8783B7A2EC4ED3C00157731 /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B792EC4ED3C00157731 /* SignUpView.swift */; };
+		D8783B7D2EC4EE0B00157731 /* UserDataModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D8783B7B2EC4EE0B00157731 /* UserDataModel.xcdatamodeld */; };
+		D8783B7E2EC4EE2000157731 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B7F2EC4EE2000157731 /* AuthService.swift */; };
+		D8783B802EC4EE3000157731 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B812EC4EE3000157731 /* DashboardView.swift */; };
+		D8783B832EC4EE4000157731 /* ScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B842EC4EE4000157731 /* ScannerView.swift */; };
+		D8783B852EC4EE5000157731 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B862EC4EE5000157731 /* SettingsView.swift */; };
+		D8783B872EC4EE6000157731 /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B882EC4EE6000157731 /* ThemeManager.swift */; };
+		D8783B892EC4EE7000157731 /* BibliothequeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B8A2EC4EE7000157731 /* BibliothequeView.swift */; };
+		D8783B8B2EC4EE8000157731 /* LanguageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B8C2EC4EE8000157731 /* LanguageManager.swift */; };
+		D8783B8D2EC4EE9000157731 /* LanguageSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B8E2EC4EE9000157731 /* LanguageSelectionView.swift */; };
+		D8783B8F2EC4EEA000157731 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B902EC4EEA000157731 /* ProfileView.swift */; };
+		D8783B912EC4EEB000157731 /* MenuViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B922EC4EEB000157731 /* MenuViews.swift */; };
+		D8783B932EC4EEC000157731 /* ChatbotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B942EC4EEC000157731 /* ChatbotView.swift */; };
+		D8783B952EC4EED000157731 /* AllPartsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B962EC4EED000157731 /* AllPartsView.swift */; };
+		D8783B972EC4EEE000157731 /* AllQuizzesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B982EC4EEE000157731 /* AllQuizzesView.swift */; };
+		D8783B992EC4EEF000157731 /* QuizService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B9A2EC4EEF000157731 /* QuizService.swift */; };
+		D8783B9B2EC4EF0000157731 /* QuizCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B9C2EC4EF0000157731 /* QuizCard.swift */; };
+		D8783B9D2EC4EF1000157731 /* QuizHistoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783B9E2EC4EF1000157731 /* QuizHistoryManager.swift */; };
+		D8783B9F2EC4EF2000157731 /* QuizHistoryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BA02EC4EF2000157731 /* QuizHistoryCard.swift */; };
+		D8783BA12EC4EF3000157731 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BA22EC4EF3000157731 /* Models.swift */; };
+		D8783BA32EC4EF4000157731 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BA42EC4EF4000157731 /* Components.swift */; };
+		D8783BA52EC4EF5000157731 /* BottomMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BA62EC4EF5000157731 /* BottomMenuView.swift */; };
+		D8783BA72EC4EF6000157731 /* NotificationPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BA82EC4EF6000157731 /* NotificationPopoverView.swift */; };
+		D8783BA92EC4EF7000157731 /* GlobalSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BAA2EC4EF7000157731 /* GlobalSearchService.swift */; };
+		D8783BAB2EC4EF8000157731 /* SearchResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BAC2EC4EF8000157731 /* SearchResultsView.swift */; };
+		D8783BAE2EC4EFA000157731 /* FilteredPartsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BAF2EC4EFA000157731 /* FilteredPartsView.swift */; };
+		D8783BB02EC4EFC000157731 /* AIRecommendationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BB12EC4EFC000157731 /* AIRecommendationService.swift */; };
+		D8783BB22EC4EFD000157731 /* AIEducationalSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BB32EC4EFD000157731 /* AIEducationalSheetView.swift */; };
+		D8783BB42EC4EFE000157731 /* LibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8783BB52EC4EFE000157731 /* LibraryService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		425DD8CB2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8CC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8CD2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD8CE2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD8CF2EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD8D02EDCEEF0006BCC41 /* téléchargement (5).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (5).jpeg"; sourceTree = "<group>"; };
+		425DD8D12EDCEEF0006BCC41 /* téléchargement (6).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (6).jpeg"; sourceTree = "<group>"; };
+		425DD8D32EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8D42EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8D52EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD8D72EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8D82EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8D92EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD8DB2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8DC2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD8DE2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8DF2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8E02EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD8E22EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8E32EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8E42EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD8E62EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8E72EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8E82EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD8E92EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD8EB2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8EC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8ED2EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD8F02EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8F12EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8F22EDCEEF0006BCC41 /* téléchargement (5).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (5).jpeg"; sourceTree = "<group>"; };
+		425DD8F42EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8F52EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8F62EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD8F72EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD8F82EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD8FA2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8FB2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD8FD2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD8FE2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD8FF2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9012EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9022EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9032EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9062EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9072EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9092EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD90A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD90B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD90D2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD90E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD90F2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9112EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9122EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9132EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9182EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9192EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD91A2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD91D2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD91E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD91F2EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD9212EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9222EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9232EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9242EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9262EDCEEF0006BCC41 /* infiniti (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "infiniti (3).jpeg"; sourceTree = "<group>"; };
+		425DD9272EDCEEF0006BCC41 /* nissan.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = nissan.jpeg; sourceTree = "<group>"; };
+		425DD9282EDCEEF0006BCC41 /* nissant.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = nissant.jpeg; sourceTree = "<group>"; };
+		425DD92A2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD92B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD92C2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD92D2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD92F2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9302EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9312EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD9332EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9342EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9352EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9362EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9392EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD93A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD93B2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD93D2EDCEEF0006BCC41 /* alternateurgeneral.webp */ = {isa = PBXFileReference; lastKnownFileType = file; path = alternateurgeneral.webp; sourceTree = "<group>"; };
+		425DD93E2EDCEEF0006BCC41 /* altpeugeot206.webp */ = {isa = PBXFileReference; lastKnownFileType = file; path = altpeugeot206.webp; sourceTree = "<group>"; };
+		425DD93F2EDCEEF0006BCC41 /* altpg2062.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = altpg2062.jpeg; sourceTree = "<group>"; };
+		425DD9402EDCEEF0006BCC41 /* altpg2063.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = altpg2063.jpeg; sourceTree = "<group>"; };
+		425DD9412EDCEEF0006BCC41 /* altvwpolo5.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = altvwpolo5.jpeg; sourceTree = "<group>"; };
+		425DD9422EDCEEF0006BCC41 /* altvwpolo52.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = altvwpolo52.jpeg; sourceTree = "<group>"; };
+		425DD9442EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9452EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9462EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9472EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD9492EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD94A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD94B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD94D2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD94E2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9502EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9512EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9522EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9542EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9552EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9562EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD95A2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD95B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD95D2EDCEEF0006BCC41 /* images.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = images.jpeg; sourceTree = "<group>"; };
+		425DD95E2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD95F2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9612EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9622EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9632EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9642EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD9672EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9682EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9692EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD96B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD96D2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9702EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9712EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9722EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9732EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9752EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9762EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9772EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9782EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD97A2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD97B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD97C2EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD97E2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD97F2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9802EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9812EDCEEF0006BCC41 /* téléchargement (7).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (7).jpeg"; sourceTree = "<group>"; };
+		425DD9842EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9862EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9872EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9892EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD98C2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD98D2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD98E2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9902EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9912EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9922EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9942EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9952EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9982EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9992EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD99A2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD99D2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD99E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD99F2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9A02EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9A22EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9A32EDCEEF0006BCC41 /* téléchargement (4).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (4).jpeg"; sourceTree = "<group>"; };
+		425DD9A52EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9A62EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9A72EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9A82EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9AB2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9AC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9AE2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9AF2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9B12EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9B32EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9B42EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9B62EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9B82EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9BB2EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9BC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9BD2EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		425DD9BE2EDCEEF0006BCC41 /* téléchargement (3).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (3).jpeg"; sourceTree = "<group>"; };
+		425DD9C02EDCEEF0006BCC41 /* téléchargement.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement.jpeg"; sourceTree = "<group>"; };
+		425DD9C12EDCEEF0006BCC41 /* téléchargement (1).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (1).jpeg"; sourceTree = "<group>"; };
+		425DD9C22EDCEEF0006BCC41 /* téléchargement (2).jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "téléchargement (2).jpeg"; sourceTree = "<group>"; };
+		D8311C192ED4849100DADB7C /* NotificationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationStore.swift; sourceTree = "<group>"; };
+		D8311C1C2ED484C500DADB7C /* NewsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsService.swift; sourceTree = "<group>"; };
+		D8311C1E2ED484E300DADB7C /* NotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsView.swift; sourceTree = "<group>"; };
+		D8311C202ED4851D00DADB7C /* NewsRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsRowView.swift; sourceTree = "<group>"; };
+		D8311C222ED4853F00DADB7C /* NewsCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsCarouselView.swift; sourceTree = "<group>"; };
+		D8783B582EC4E85F00157731 /* mecaLens1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mecaLens1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8783B5B2EC4E85F00157731 /* mecaLens1App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mecaLens1App.swift; sourceTree = "<group>"; };
+		D8783B5D2EC4E85F00157731 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D8783B5F2EC4E86000157731 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D8783B622EC4E86000157731 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D8783B672EC4E86000157731 /* mecaLens1.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = mecaLens1.xcdatamodel; sourceTree = "<group>"; };
+		D8783B712EC4EB5E00157731 /* UserManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserManager.swift; sourceTree = "<group>"; };
+		D8783B752EC4EB8800157731 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		D8783B772EC4ED1B00157731 /* forgotPasswordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = forgotPasswordView.swift; sourceTree = "<group>"; };
+		D8783B792EC4ED3C00157731 /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		D8783B7C2EC4EE0B00157731 /* UserDataModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = UserDataModel.xcdatamodel; sourceTree = "<group>"; };
+		D8783B7F2EC4EE2000157731 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		D8783B812EC4EE3000157731 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		D8783B842EC4EE4000157731 /* ScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerView.swift; sourceTree = "<group>"; };
+		D8783B862EC4EE5000157731 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D8783B882EC4EE6000157731 /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		D8783B8A2EC4EE7000157731 /* BibliothequeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibliothequeView.swift; sourceTree = "<group>"; };
+		D8783B8C2EC4EE8000157731 /* LanguageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageManager.swift; sourceTree = "<group>"; };
+		D8783B8E2EC4EE9000157731 /* LanguageSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageSelectionView.swift; sourceTree = "<group>"; };
+		D8783B902EC4EEA000157731 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		D8783B922EC4EEB000157731 /* MenuViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuViews.swift; sourceTree = "<group>"; };
+		D8783B942EC4EEC000157731 /* ChatbotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatbotView.swift; sourceTree = "<group>"; };
+		D8783B962EC4EED000157731 /* AllPartsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllPartsView.swift; sourceTree = "<group>"; };
+		D8783B982EC4EEE000157731 /* AllQuizzesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllQuizzesView.swift; sourceTree = "<group>"; };
+		D8783B9A2EC4EEF000157731 /* QuizService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizService.swift; sourceTree = "<group>"; };
+		D8783B9C2EC4EF0000157731 /* QuizCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizCard.swift; sourceTree = "<group>"; };
+		D8783B9E2EC4EF1000157731 /* QuizHistoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizHistoryManager.swift; sourceTree = "<group>"; };
+		D8783BA02EC4EF2000157731 /* QuizHistoryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizHistoryCard.swift; sourceTree = "<group>"; };
+		D8783BA22EC4EF3000157731 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D8783BA42EC4EF4000157731 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		D8783BA62EC4EF5000157731 /* BottomMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomMenuView.swift; sourceTree = "<group>"; };
+		D8783BA82EC4EF6000157731 /* NotificationPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPopoverView.swift; sourceTree = "<group>"; };
+		D8783BAA2EC4EF7000157731 /* GlobalSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalSearchService.swift; sourceTree = "<group>"; };
+		D8783BAC2EC4EF8000157731 /* SearchResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchResultsView.swift; sourceTree = "<group>"; };
+		D8783BAF2EC4EFA000157731 /* FilteredPartsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilteredPartsView.swift; sourceTree = "<group>"; };
+		D8783BB12EC4EFC000157731 /* AIRecommendationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIRecommendationService.swift; sourceTree = "<group>"; };
+		D8783BB32EC4EFD000157731 /* AIEducationalSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIEducationalSheetView.swift; sourceTree = "<group>"; };
+		D8783BB52EC4EFE000157731 /* LibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D8783B552EC4E85F00157731 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		425DD8D22EDCEEF0006BCC41 /* Capteur de température */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8CB2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8CC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8CD2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD8CE2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+				425DD8CF2EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+				425DD8D02EDCEEF0006BCC41 /* téléchargement (5).jpeg */,
+				425DD8D12EDCEEF0006BCC41 /* téléchargement (6).jpeg */,
+			);
+			path = "Capteur de température";
+			sourceTree = "<group>";
+		};
+		425DD8D62EDCEEF0006BCC41 /* Durites de refroidissement */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8D32EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8D42EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8D52EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "Durites de refroidissement";
+			sourceTree = "<group>";
+		};
+		425DD8DA2EDCEEF0006BCC41 /* Filtre à air “Cold Air Intake” */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8D72EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8D82EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8D92EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Filtre à air “Cold Air Intake”";
+			sourceTree = "<group>";
+		};
+		425DD8DD2EDCEEF0006BCC41 /* Filtre à air cabine (Airbox OEM) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8DB2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8DC2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Filtre à air cabine (Airbox OEM)";
+			sourceTree = "<group>";
+		};
+		425DD8E12EDCEEF0006BCC41 /* filtre a air conique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8DE2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8DF2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8E02EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "filtre a air conique";
+			sourceTree = "<group>";
+		};
+		425DD8E52EDCEEF0006BCC41 /* filtre a air mousse */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8E22EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8E32EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8E42EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "filtre a air mousse";
+			sourceTree = "<group>";
+		};
+		425DD8EA2EDCEEF0006BCC41 /* filtre a air sec */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8E62EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8E72EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8E82EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD8E92EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "filtre a air sec";
+			sourceTree = "<group>";
+		};
+		425DD8EE2EDCEEF0006BCC41 /* filtre a air sport */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8EB2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8EC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8ED2EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "filtre a air sport";
+			sourceTree = "<group>";
+		};
+		425DD8EF2EDCEEF0006BCC41 /* filtre a air */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8DA2EDCEEF0006BCC41 /* Filtre à air “Cold Air Intake” */,
+				425DD8DD2EDCEEF0006BCC41 /* Filtre à air cabine (Airbox OEM) */,
+				425DD8E12EDCEEF0006BCC41 /* filtre a air conique */,
+				425DD8E52EDCEEF0006BCC41 /* filtre a air mousse */,
+				425DD8EA2EDCEEF0006BCC41 /* filtre a air sec */,
+				425DD8EE2EDCEEF0006BCC41 /* filtre a air sport */,
+			);
+			path = "filtre a air";
+			sourceTree = "<group>";
+		};
+		425DD8F32EDCEEF0006BCC41 /* Filtre carburant diesel */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8F02EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8F12EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8F22EDCEEF0006BCC41 /* téléchargement (5).jpeg */,
+			);
+			path = "Filtre carburant diesel";
+			sourceTree = "<group>";
+		};
+		425DD8F92EDCEEF0006BCC41 /* Filtre carburant essence */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8F42EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8F52EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8F62EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD8F72EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+				425DD8F82EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "Filtre carburant essence";
+			sourceTree = "<group>";
+		};
+		425DD8FC2EDCEEF0006BCC41 /* Filtre haute pression (injection directe) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8FA2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8FB2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Filtre haute pression (injection directe)";
+			sourceTree = "<group>";
+		};
+		425DD9002EDCEEF0006BCC41 /* Filtre intégré à la pompe */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8FD2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD8FE2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD8FF2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Filtre intégré à la pompe";
+			sourceTree = "<group>";
+		};
+		425DD9042EDCEEF0006BCC41 /* Séparateur d’eau (diesel) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9012EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9022EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9032EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Séparateur d’eau (diesel)";
+			sourceTree = "<group>";
+		};
+		425DD9052EDCEEF0006BCC41 /* filtre a carburant */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8F32EDCEEF0006BCC41 /* Filtre carburant diesel */,
+				425DD8F92EDCEEF0006BCC41 /* Filtre carburant essence */,
+				425DD8FC2EDCEEF0006BCC41 /* Filtre haute pression (injection directe) */,
+				425DD9002EDCEEF0006BCC41 /* Filtre intégré à la pompe */,
+				425DD9042EDCEEF0006BCC41 /* Séparateur d’eau (diesel) */,
+			);
+			path = "filtre a carburant";
+			sourceTree = "<group>";
+		};
+		425DD9082EDCEEF0006BCC41 /* Filtre à huile à cartouche */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9062EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9072EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+			);
+			path = "Filtre à huile à cartouche";
+			sourceTree = "<group>";
+		};
+		425DD90C2EDCEEF0006BCC41 /* Filtre à huile haute performance */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9092EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD90A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD90B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Filtre à huile haute performance";
+			sourceTree = "<group>";
+		};
+		425DD9102EDCEEF0006BCC41 /* Filtre à huile métallique réutilisable */ = {
+			isa = PBXGroup;
+			children = (
+				425DD90D2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD90E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD90F2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Filtre à huile métallique réutilisable";
+			sourceTree = "<group>";
+		};
+		425DD9142EDCEEF0006BCC41 /* Filtre à huile spin-on (à visser) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9112EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9122EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9132EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Filtre à huile spin-on (à visser)";
+			sourceTree = "<group>";
+		};
+		425DD9152EDCEEF0006BCC41 /* filtre a huile */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9082EDCEEF0006BCC41 /* Filtre à huile à cartouche */,
+				425DD90C2EDCEEF0006BCC41 /* Filtre à huile haute performance */,
+				425DD9102EDCEEF0006BCC41 /* Filtre à huile métallique réutilisable */,
+				425DD9142EDCEEF0006BCC41 /* Filtre à huile spin-on (à visser) */,
+			);
+			path = "filtre a huile";
+			sourceTree = "<group>";
+		};
+		425DD9162EDCEEF0006BCC41 /* filtres */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8EF2EDCEEF0006BCC41 /* filtre a air */,
+				425DD9052EDCEEF0006BCC41 /* filtre a carburant */,
+				425DD9152EDCEEF0006BCC41 /* filtre a huile */,
+			);
+			path = filtres;
+			sourceTree = "<group>";
+		};
+		425DD9172EDCEEF0006BCC41 /* Liquide de refroidissement */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Liquide de refroidissement";
+			sourceTree = "<group>";
+		};
+		425DD91B2EDCEEF0006BCC41 /* Bosch 0124525017 (Volkswagen  Audi 1.9 TDI */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9182EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9192EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD91A2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Bosch 0124525017 (Volkswagen  Audi 1.9 TDI";
+			sourceTree = "<group>";
+		};
+		425DD91C2EDCEEF0006BCC41 /* Bosch AL9960N bmw s3 */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Bosch AL9960N bmw s3";
+			sourceTree = "<group>";
+		};
+		425DD9202EDCEEF0006BCC41 /* Delphi A0051 */ = {
+			isa = PBXGroup;
+			children = (
+				425DD91D2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD91E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD91F2EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "Delphi A0051";
+			sourceTree = "<group>";
+		};
+		425DD9252EDCEEF0006BCC41 /* Denso DAN998 (Toyota  Mazda) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9212EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9222EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9232EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9242EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Denso DAN998 (Toyota  Mazda)";
+			sourceTree = "<group>";
+		};
+		425DD9292EDCEEF0006BCC41 /* Hitachi LR1110-701 */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9262EDCEEF0006BCC41 /* infiniti (3).jpeg */,
+				425DD9272EDCEEF0006BCC41 /* nissan.jpeg */,
+				425DD9282EDCEEF0006BCC41 /* nissant.jpeg */,
+			);
+			path = "Hitachi LR1110-701";
+			sourceTree = "<group>";
+		};
+		425DD92E2EDCEEF0006BCC41 /* Magneti Marelli 063341217010 */ = {
+			isa = PBXGroup;
+			children = (
+				425DD92A2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD92B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD92C2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD92D2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Magneti Marelli 063341217010";
+			sourceTree = "<group>";
+		};
+		425DD9322EDCEEF0006BCC41 /* Mitsubishi A3TG0491 */ = {
+			isa = PBXGroup;
+			children = (
+				425DD92F2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9302EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9312EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "Mitsubishi A3TG0491";
+			sourceTree = "<group>";
+		};
+		425DD9372EDCEEF0006BCC41 /* Prestolite AVi160P */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9332EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9342EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9352EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9362EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Prestolite AVi160P";
+			sourceTree = "<group>";
+		};
+		425DD9382EDCEEF0006BCC41 /* Valeo 437609 (Peugeot  Citroën HDi) */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Valeo 437609 (Peugeot  Citroën HDi)";
+			sourceTree = "<group>";
+		};
+		425DD93C2EDCEEF0006BCC41 /* Valeo TG17C030 */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9392EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD93A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD93B2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Valeo TG17C030";
+			sourceTree = "<group>";
+		};
+		425DD9432EDCEEF0006BCC41 /* alternateur */ = {
+			isa = PBXGroup;
+			children = (
+				425DD91B2EDCEEF0006BCC41 /* Bosch 0124525017 (Volkswagen  Audi 1.9 TDI */,
+				425DD91C2EDCEEF0006BCC41 /* Bosch AL9960N bmw s3 */,
+				425DD9202EDCEEF0006BCC41 /* Delphi A0051 */,
+				425DD9252EDCEEF0006BCC41 /* Denso DAN998 (Toyota  Mazda) */,
+				425DD9292EDCEEF0006BCC41 /* Hitachi LR1110-701 */,
+				425DD92E2EDCEEF0006BCC41 /* Magneti Marelli 063341217010 */,
+				425DD9322EDCEEF0006BCC41 /* Mitsubishi A3TG0491 */,
+				425DD9372EDCEEF0006BCC41 /* Prestolite AVi160P */,
+				425DD9382EDCEEF0006BCC41 /* Valeo 437609 (Peugeot  Citroën HDi) */,
+				425DD93C2EDCEEF0006BCC41 /* Valeo TG17C030 */,
+				425DD93D2EDCEEF0006BCC41 /* alternateurgeneral.webp */,
+				425DD93E2EDCEEF0006BCC41 /* altpeugeot206.webp */,
+				425DD93F2EDCEEF0006BCC41 /* altpg2062.jpeg */,
+				425DD9402EDCEEF0006BCC41 /* altpg2063.jpeg */,
+				425DD9412EDCEEF0006BCC41 /* altvwpolo5.jpeg */,
+				425DD9422EDCEEF0006BCC41 /* altvwpolo52.jpeg */,
+			);
+			path = alternateur;
+			sourceTree = "<group>";
+		};
+		425DD9482EDCEEF0006BCC41 /* moteur a essence */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9442EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9452EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9462EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9472EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "moteur a essence";
+			sourceTree = "<group>";
+		};
+		425DD94C2EDCEEF0006BCC41 /* moteur diesel */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9492EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD94A2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD94B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "moteur diesel";
+			sourceTree = "<group>";
+		};
+		425DD94F2EDCEEF0006BCC41 /* moteur eléctrique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD94D2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD94E2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "moteur eléctrique";
+			sourceTree = "<group>";
+		};
+		425DD9532EDCEEF0006BCC41 /* moteur hybride */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9502EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9512EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9522EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "moteur hybride";
+			sourceTree = "<group>";
+		};
+		425DD9572EDCEEF0006BCC41 /* moteur turbocompressé */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9542EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9552EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9562EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "moteur turbocompressé";
+			sourceTree = "<group>";
+		};
+		425DD9582EDCEEF0006BCC41 /* moteurs */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9482EDCEEF0006BCC41 /* moteur a essence */,
+				425DD94C2EDCEEF0006BCC41 /* moteur diesel */,
+				425DD94F2EDCEEF0006BCC41 /* moteur eléctrique */,
+				425DD9532EDCEEF0006BCC41 /* moteur hybride */,
+				425DD9572EDCEEF0006BCC41 /* moteur turbocompressé */,
+			);
+			path = moteurs;
+			sourceTree = "<group>";
+		};
+		425DD9592EDCEEF0006BCC41 /* moteur */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9432EDCEEF0006BCC41 /* alternateur */,
+				425DD9582EDCEEF0006BCC41 /* moteurs */,
+			);
+			path = moteur;
+			sourceTree = "<group>";
+		};
+		425DD95C2EDCEEF0006BCC41 /* Pompe à eau à double débit */ = {
+			isa = PBXGroup;
+			children = (
+				425DD95A2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD95B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+			);
+			path = "Pompe à eau à double débit";
+			sourceTree = "<group>";
+		};
+		425DD9602EDCEEF0006BCC41 /* Pompe à eau électrique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD95D2EDCEEF0006BCC41 /* images.jpeg */,
+				425DD95E2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD95F2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Pompe à eau électrique";
+			sourceTree = "<group>";
+		};
+		425DD9652EDCEEF0006BCC41 /* Pompe à eau mécanique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9612EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9622EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9632EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9642EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "Pompe à eau mécanique";
+			sourceTree = "<group>";
+		};
+		425DD9662EDCEEF0006BCC41 /* pompe a eau */ = {
+			isa = PBXGroup;
+			children = (
+				425DD95C2EDCEEF0006BCC41 /* Pompe à eau à double débit */,
+				425DD9602EDCEEF0006BCC41 /* Pompe à eau électrique */,
+				425DD9652EDCEEF0006BCC41 /* Pompe à eau mécanique */,
+			);
+			path = "pompe a eau";
+			sourceTree = "<group>";
+		};
+		425DD96A2EDCEEF0006BCC41 /* radiateur en aluminium */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9672EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9682EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9692EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "radiateur en aluminium";
+			sourceTree = "<group>";
+		};
+		425DD96C2EDCEEF0006BCC41 /* radiateur en cuivre */ = {
+			isa = PBXGroup;
+			children = (
+				425DD96B2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "radiateur en cuivre";
+			sourceTree = "<group>";
+		};
+		425DD96E2EDCEEF0006BCC41 /* radiateur en plastique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD96D2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+			);
+			path = "radiateur en plastique";
+			sourceTree = "<group>";
+		};
+		425DD96F2EDCEEF0006BCC41 /* radiateur */ = {
+			isa = PBXGroup;
+			children = (
+				425DD96A2EDCEEF0006BCC41 /* radiateur en aluminium */,
+				425DD96C2EDCEEF0006BCC41 /* radiateur en cuivre */,
+				425DD96E2EDCEEF0006BCC41 /* radiateur en plastique */,
+			);
+			path = radiateur;
+			sourceTree = "<group>";
+		};
+		425DD9742EDCEEF0006BCC41 /* Radiateur de chauffage */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9702EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9712EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9722EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9732EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Radiateur de chauffage";
+			sourceTree = "<group>";
+		};
+		425DD9792EDCEEF0006BCC41 /* AGM (Absorbent Glass Mat) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9752EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9762EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9772EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9782EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "AGM (Absorbent Glass Mat)";
+			sourceTree = "<group>";
+		};
+		425DD97D2EDCEEF0006BCC41 /* Lithium-Ion */ = {
+			isa = PBXGroup;
+			children = (
+				425DD97A2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD97B2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD97C2EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "Lithium-Ion";
+			sourceTree = "<group>";
+		};
+		425DD9822EDCEEF0006BCC41 /* Plomb-acide classique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD97E2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD97F2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9802EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9812EDCEEF0006BCC41 /* téléchargement (7).jpeg */,
+			);
+			path = "Plomb-acide classique";
+			sourceTree = "<group>";
+		};
+		425DD9832EDCEEF0006BCC41 /* batterie */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9792EDCEEF0006BCC41 /* AGM (Absorbent Glass Mat) */,
+				425DD97D2EDCEEF0006BCC41 /* Lithium-Ion */,
+				425DD9822EDCEEF0006BCC41 /* Plomb-acide classique */,
+			);
+			path = batterie;
+			sourceTree = "<group>";
+		};
+		425DD9852EDCEEF0006BCC41 /* bobine classique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9842EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+			);
+			path = "bobine classique";
+			sourceTree = "<group>";
+		};
+		425DD9882EDCEEF0006BCC41 /* bobine haute performance */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9862EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9872EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+			);
+			path = "bobine haute performance";
+			sourceTree = "<group>";
+		};
+		425DD98A2EDCEEF0006BCC41 /* bobine sur bougie */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9892EDCEEF0006BCC41 /* téléchargement.jpeg */,
+			);
+			path = "bobine sur bougie";
+			sourceTree = "<group>";
+		};
+		425DD98B2EDCEEF0006BCC41 /* bobine d'allumage */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9852EDCEEF0006BCC41 /* bobine classique */,
+				425DD9882EDCEEF0006BCC41 /* bobine haute performance */,
+				425DD98A2EDCEEF0006BCC41 /* bobine sur bougie */,
+			);
+			path = "bobine d'allumage";
+			sourceTree = "<group>";
+		};
+		425DD98F2EDCEEF0006BCC41 /* demarreur a reduction */ = {
+			isa = PBXGroup;
+			children = (
+				425DD98C2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD98D2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD98E2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "demarreur a reduction";
+			sourceTree = "<group>";
+		};
+		425DD9932EDCEEF0006BCC41 /* demarreur classique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9902EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9912EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9922EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "demarreur classique";
+			sourceTree = "<group>";
+		};
+		425DD9962EDCEEF0006BCC41 /* demarreur integré */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9942EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9952EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "demarreur integré";
+			sourceTree = "<group>";
+		};
+		425DD9972EDCEEF0006BCC41 /* démarreur */ = {
+			isa = PBXGroup;
+			children = (
+				425DD98F2EDCEEF0006BCC41 /* demarreur a reduction */,
+				425DD9932EDCEEF0006BCC41 /* demarreur classique */,
+				425DD9962EDCEEF0006BCC41 /* demarreur integré */,
+			);
+			path = "démarreur";
+			sourceTree = "<group>";
+		};
+		425DD99B2EDCEEF0006BCC41 /* fusibles */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9982EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9992EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD99A2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = fusibles;
+			sourceTree = "<group>";
+		};
+		425DD99C2EDCEEF0006BCC41 /* systeme electrique */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9832EDCEEF0006BCC41 /* batterie */,
+				425DD98B2EDCEEF0006BCC41 /* bobine d'allumage */,
+				425DD9972EDCEEF0006BCC41 /* démarreur */,
+				425DD99B2EDCEEF0006BCC41 /* fusibles */,
+			);
+			path = "systeme electrique";
+			sourceTree = "<group>";
+		};
+		425DD9A12EDCEEF0006BCC41 /* Thermostat à ouverture rapide (High-Flow  Performance) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD99D2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD99E2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD99F2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9A02EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Thermostat à ouverture rapide (High-Flow  Performance)";
+			sourceTree = "<group>";
+		};
+		425DD9A42EDCEEF0006BCC41 /* Thermostat électronique (Electronic  E-Throttle) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9A22EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9A32EDCEEF0006BCC41 /* téléchargement (4).jpeg */,
+			);
+			path = "Thermostat électronique (Electronic  E-Throttle)";
+			sourceTree = "<group>";
+		};
+		425DD9A92EDCEEF0006BCC41 /* Thermostat standard (Mechanical  Wax Pellet) */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9A52EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9A62EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9A72EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9A82EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Thermostat standard (Mechanical  Wax Pellet)";
+			sourceTree = "<group>";
+		};
+		425DD9AA2EDCEEF0006BCC41 /* thermostat */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9A12EDCEEF0006BCC41 /* Thermostat à ouverture rapide (High-Flow  Performance) */,
+				425DD9A42EDCEEF0006BCC41 /* Thermostat électronique (Electronic  E-Throttle) */,
+				425DD9A92EDCEEF0006BCC41 /* Thermostat standard (Mechanical  Wax Pellet) */,
+			);
+			path = thermostat;
+			sourceTree = "<group>";
+		};
+		425DD9AD2EDCEEF0006BCC41 /* turbo simple */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9AB2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9AC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+			);
+			path = "turbo simple";
+			sourceTree = "<group>";
+		};
+		425DD9B02EDCEEF0006BCC41 /* twin scroll turbo */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9AE2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9AF2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+			);
+			path = "twin scroll turbo";
+			sourceTree = "<group>";
+		};
+		425DD9B22EDCEEF0006BCC41 /* parallel twin turbo */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9B12EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "parallel twin turbo";
+			sourceTree = "<group>";
+		};
+		425DD9B52EDCEEF0006BCC41 /* sequential twin turbo */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9B32EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9B42EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+			);
+			path = "sequential twin turbo";
+			sourceTree = "<group>";
+		};
+		425DD9B72EDCEEF0006BCC41 /* twin turbo */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9B22EDCEEF0006BCC41 /* parallel twin turbo */,
+				425DD9B52EDCEEF0006BCC41 /* sequential twin turbo */,
+				425DD9B62EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "twin turbo";
+			sourceTree = "<group>";
+		};
+		425DD9B92EDCEEF0006BCC41 /* variable geometry turbo */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9B82EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "variable geometry turbo";
+			sourceTree = "<group>";
+		};
+		425DD9BA2EDCEEF0006BCC41 /* turbo */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9AD2EDCEEF0006BCC41 /* turbo simple */,
+				425DD9B02EDCEEF0006BCC41 /* twin scroll turbo */,
+				425DD9B72EDCEEF0006BCC41 /* twin turbo */,
+				425DD9B92EDCEEF0006BCC41 /* variable geometry turbo */,
+			);
+			path = turbo;
+			sourceTree = "<group>";
+		};
+		425DD9BF2EDCEEF0006BCC41 /* Vase d’expansion */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9BB2EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9BC2EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9BD2EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+				425DD9BE2EDCEEF0006BCC41 /* téléchargement (3).jpeg */,
+			);
+			path = "Vase d’expansion";
+			sourceTree = "<group>";
+		};
+		425DD9C32EDCEEF0006BCC41 /* Ventilateur de radiateur */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9C02EDCEEF0006BCC41 /* téléchargement.jpeg */,
+				425DD9C12EDCEEF0006BCC41 /* téléchargement (1).jpeg */,
+				425DD9C22EDCEEF0006BCC41 /* téléchargement (2).jpeg */,
+			);
+			path = "Ventilateur de radiateur";
+			sourceTree = "<group>";
+		};
+		425DD9C42EDCEEF0006BCC41 /* pieces */ = {
+			isa = PBXGroup;
+			children = (
+				425DD8D22EDCEEF0006BCC41 /* Capteur de température */,
+				425DD8D62EDCEEF0006BCC41 /* Durites de refroidissement */,
+				425DD9162EDCEEF0006BCC41 /* filtres */,
+				425DD9172EDCEEF0006BCC41 /* Liquide de refroidissement */,
+				425DD9592EDCEEF0006BCC41 /* moteur */,
+				425DD9662EDCEEF0006BCC41 /* pompe a eau */,
+				425DD96F2EDCEEF0006BCC41 /* radiateur */,
+				425DD9742EDCEEF0006BCC41 /* Radiateur de chauffage */,
+				425DD99C2EDCEEF0006BCC41 /* systeme electrique */,
+				425DD9AA2EDCEEF0006BCC41 /* thermostat */,
+				425DD9BA2EDCEEF0006BCC41 /* turbo */,
+				425DD9BF2EDCEEF0006BCC41 /* Vase d’expansion */,
+				425DD9C32EDCEEF0006BCC41 /* Ventilateur de radiateur */,
+			);
+			path = pieces;
+			sourceTree = "<group>";
+		};
+		D8311C152ED4804A00DADB7C /* carParts */ = {
+			isa = PBXGroup;
+			children = (
+				425DD9C42EDCEEF0006BCC41 /* pieces */,
+			);
+			path = carParts;
+			sourceTree = "<group>";
+		};
+		D8311C182ED4847B00DADB7C /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				D8311C192ED4849100DADB7C /* NotificationStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		D8311C1B2ED484A100DADB7C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D8311C1C2ED484C500DADB7C /* NewsService.swift */,
+				D8783BAA2EC4EF7000157731 /* GlobalSearchService.swift */,
+				D8783BB12EC4EFC000157731 /* AIRecommendationService.swift */,
+				D8783BB52EC4EFE000157731 /* LibraryService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D8783B4F2EC4E85F00157731 = {
+			isa = PBXGroup;
+			children = (
+				D8783B5A2EC4E85F00157731 /* mecaLens */,
+				D8783B592EC4E85F00157731 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D8783B592EC4E85F00157731 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D8783B582EC4E85F00157731 /* mecaLens1.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8783B5A2EC4E85F00157731 /* mecaLens */ = {
+			isa = PBXGroup;
+			children = (
+				D8311C1B2ED484A100DADB7C /* Services */,
+				D8311C182ED4847B00DADB7C /* Stores */,
+				D8311C152ED4804A00DADB7C /* carParts */,
+				D8783B6F2EC4EB1500157731 /* Model */,
+				D8783B6E2EC4EB0900157731 /* ViewModel */,
+				D8783BAD2EC4EF9000157731 /* Views */,
+				D8783B5B2EC4E85F00157731 /* mecaLens1App.swift */,
+				D8783B5D2EC4E85F00157731 /* ContentView.swift */,
+				D8311C202ED4851D00DADB7C /* NewsRowView.swift */,
+				D8783B922EC4EEB000157731 /* MenuViews.swift */,
+				D8311C1E2ED484E300DADB7C /* NotificationsView.swift */,
+				D8783B772EC4ED1B00157731 /* forgotPasswordView.swift */,
+				D8783B792EC4ED3C00157731 /* SignUpView.swift */,
+				D8783B812EC4EE3000157731 /* DashboardView.swift */,
+				D8783B842EC4EE4000157731 /* ScannerView.swift */,
+				D8783B862EC4EE5000157731 /* SettingsView.swift */,
+				D8783B882EC4EE6000157731 /* ThemeManager.swift */,
+				D8783B8C2EC4EE8000157731 /* LanguageManager.swift */,
+				D8783B8E2EC4EE9000157731 /* LanguageSelectionView.swift */,
+				D8783B902EC4EEA000157731 /* ProfileView.swift */,
+				D8311C222ED4853F00DADB7C /* NewsCarouselView.swift */,
+				D8783B942EC4EEC000157731 /* ChatbotView.swift */,
+				D8783B962EC4EED000157731 /* AllPartsView.swift */,
+				D8783B982EC4EEE000157731 /* AllQuizzesView.swift */,
+				D8783B9A2EC4EEF000157731 /* QuizService.swift */,
+				D8783B9C2EC4EF0000157731 /* QuizCard.swift */,
+				D8783B9E2EC4EF1000157731 /* QuizHistoryManager.swift */,
+				D8783BA02EC4EF2000157731 /* QuizHistoryCard.swift */,
+				D8783BA22EC4EF3000157731 /* Models.swift */,
+				D8783BA42EC4EF4000157731 /* Components.swift */,
+				D8783BA62EC4EF5000157731 /* BottomMenuView.swift */,
+				D8783BA82EC4EF6000157731 /* NotificationPopoverView.swift */,
+				D8783B7B2EC4EE0B00157731 /* UserDataModel.xcdatamodeld */,
+				D8783B5F2EC4E86000157731 /* Assets.xcassets */,
+				D8783B662EC4E86000157731 /* mecaLens1.xcdatamodeld */,
+				D8783B612EC4E86000157731 /* Preview Content */,
+			);
+			path = mecaLens;
+			sourceTree = "<group>";
+		};
+		D8783B612EC4E86000157731 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				D8783B622EC4E86000157731 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		D8783B6E2EC4EB0900157731 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				D8783B712EC4EB5E00157731 /* UserManager.swift */,
+				D8783B8A2EC4EE7000157731 /* BibliothequeView.swift */,
+				D8783B7F2EC4EE2000157731 /* AuthService.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		D8783B6F2EC4EB1500157731 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				D8783B752EC4EB8800157731 /* PersistenceController.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D8783BAD2EC4EF9000157731 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D8783BAC2EC4EF8000157731 /* SearchResultsView.swift */,
+				D8783BAF2EC4EFA000157731 /* FilteredPartsView.swift */,
+				D8783BB32EC4EFD000157731 /* AIEducationalSheetView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D8783B572EC4E85F00157731 /* mecaLens1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8783B6B2EC4E86000157731 /* Build configuration list for PBXNativeTarget "mecaLens1" */;
+			buildPhases = (
+				D8783B542EC4E85F00157731 /* Sources */,
+				D8783B552EC4E85F00157731 /* Frameworks */,
+				D8783B562EC4E85F00157731 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = mecaLens1;
+			productName = mecaLens1;
+			productReference = D8783B582EC4E85F00157731 /* mecaLens1.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D8783B502EC4E85F00157731 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D8783B572EC4E85F00157731 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = D8783B532EC4E85F00157731 /* Build configuration list for PBXProject "mecaLens1" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D8783B4F2EC4E85F00157731;
+			productRefGroup = D8783B592EC4E85F00157731 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D8783B572EC4E85F00157731 /* mecaLens1 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D8783B562EC4E85F00157731 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8783B632EC4E86000157731 /* Preview Assets.xcassets in Resources */,
+				D8783B602EC4E86000157731 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D8783B542EC4E85F00157731 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8783B762EC4EB8800157731 /* PersistenceController.swift in Sources */,
+				D8783B5E2EC4E85F00157731 /* ContentView.swift in Sources */,
+				D8783B782EC4ED1B00157731 /* forgotPasswordView.swift in Sources */,
+				D8783B7A2EC4ED3C00157731 /* SignUpView.swift in Sources */,
+				D8783B802EC4EE3000157731 /* DashboardView.swift in Sources */,
+				D8783B832EC4EE4000157731 /* ScannerView.swift in Sources */,
+				D8783B852EC4EE5000157731 /* SettingsView.swift in Sources */,
+				D8311C212ED4851D00DADB7C /* NewsRowView.swift in Sources */,
+				D8783B872EC4EE6000157731 /* ThemeManager.swift in Sources */,
+				D8311C1A2ED4849100DADB7C /* NotificationStore.swift in Sources */,
+				D8783B892EC4EE7000157731 /* BibliothequeView.swift in Sources */,
+				D8783B8B2EC4EE8000157731 /* LanguageManager.swift in Sources */,
+				D8783B8D2EC4EE9000157731 /* LanguageSelectionView.swift in Sources */,
+				D8783B8F2EC4EEA000157731 /* ProfileView.swift in Sources */,
+				D8783B912EC4EEB000157731 /* MenuViews.swift in Sources */,
+				D8783B932EC4EEC000157731 /* ChatbotView.swift in Sources */,
+				D8311C1D2ED484C500DADB7C /* NewsService.swift in Sources */,
+				D8783B952EC4EED000157731 /* AllPartsView.swift in Sources */,
+				D8783B972EC4EEE000157731 /* AllQuizzesView.swift in Sources */,
+				D8783B992EC4EEF000157731 /* QuizService.swift in Sources */,
+				D8783B9B2EC4EF0000157731 /* QuizCard.swift in Sources */,
+				D8783B9D2EC4EF1000157731 /* QuizHistoryManager.swift in Sources */,
+				D8783B9F2EC4EF2000157731 /* QuizHistoryCard.swift in Sources */,
+				D8783B5C2EC4E85F00157731 /* mecaLens1App.swift in Sources */,
+				D8783B7D2EC4EE0B00157731 /* UserDataModel.xcdatamodeld in Sources */,
+				D8311C232ED4853F00DADB7C /* NewsCarouselView.swift in Sources */,
+				D8783B722EC4EB5E00157731 /* UserManager.swift in Sources */,
+				D8783B7E2EC4EE2000157731 /* AuthService.swift in Sources */,
+				D8783B682EC4E86000157731 /* mecaLens1.xcdatamodeld in Sources */,
+				D8311C1F2ED484E300DADB7C /* NotificationsView.swift in Sources */,
+				D8783BA12EC4EF3000157731 /* Models.swift in Sources */,
+				D8783BA32EC4EF4000157731 /* Components.swift in Sources */,
+				D8783BA52EC4EF5000157731 /* BottomMenuView.swift in Sources */,
+				D8783BA72EC4EF6000157731 /* NotificationPopoverView.swift in Sources */,
+				D8783BA92EC4EF7000157731 /* GlobalSearchService.swift in Sources */,
+				D8783BAB2EC4EF8000157731 /* SearchResultsView.swift in Sources */,
+				D8783BAE2EC4EFA000157731 /* FilteredPartsView.swift in Sources */,
+				D8783BB02EC4EFC000157731 /* AIRecommendationService.swift in Sources */,
+				D8783BB22EC4EFD000157731 /* AIEducationalSheetView.swift in Sources */,
+				D8783BB42EC4EFE000157731 /* LibraryService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D8783B692EC4E86000157731 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D8783B6A2EC4E86000157731 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D8783B6C2EC4E86000157731 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"mecaLens/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "MecaLens a besoin d'accéder à votre caméra pour scanner des pièces mécaniques.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "MecaLens a besoin d'accéder à votre galerie photo pour sélectionner des images à analyser.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tn.esprit.mecaLens1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D8783B6D2EC4E86000157731 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"mecaLens/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "MecaLens a besoin d'accéder à votre caméra pour scanner des pièces mécaniques.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "MecaLens a besoin d'accéder à votre galerie photo pour sélectionner des images à analyser.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tn.esprit.mecaLens1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D8783B532EC4E85F00157731 /* Build configuration list for PBXProject "mecaLens1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8783B692EC4E86000157731 /* Debug */,
+				D8783B6A2EC4E86000157731 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8783B6B2EC4E86000157731 /* Build configuration list for PBXNativeTarget "mecaLens1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8783B6C2EC4E86000157731 /* Debug */,
+				D8783B6D2EC4E86000157731 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		D8783B662EC4E86000157731 /* mecaLens1.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				D8783B672EC4E86000157731 /* mecaLens1.xcdatamodel */,
+			);
+			currentVersion = D8783B672EC4E86000157731 /* mecaLens1.xcdatamodel */;
+			path = mecaLens1.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+		D8783B7B2EC4EE0B00157731 /* UserDataModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				D8783B7C2EC4EE0B00157731 /* UserDataModel.xcdatamodel */,
+			);
+			currentVersion = D8783B7C2EC4EE0B00157731 /* UserDataModel.xcdatamodel */;
+			path = UserDataModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = D8783B502EC4E85F00157731 /* Project object */;
+}
